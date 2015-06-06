@@ -21,8 +21,8 @@ We can execute two operations over the resource UserConfig:
 
 **Request:**
 
-HTTP Method: POST
-URL: http://localhost:9022/mofficer/api/user-configs
+HTTP Method: POST <br>
+URL: http://localhost:9022/mofficer/api/user-configs <br>
 Payload: 
 
     {
@@ -36,7 +36,7 @@ Payload:
 
 **Response:**
 
-Status code: 201
+Status code: 201 <br>
 Entity: 
 
     {
@@ -52,12 +52,12 @@ Entity:
 
 **Request:**
 
-HTTP Method: GET
+HTTP Method: GET <br>
 URL: http://localhost:9022/mofficer/api/user-configs/senderId
 
 **Response:**
 
-Status code: 200
+Status code: 200 <br>
 Entity: 
 
      {
@@ -86,8 +86,8 @@ We can execute two operations over the resource EmailInfo:
 
 **Request:**
 
-HTTP Method: POST
-URL: http://localhost:9022/mofficer/api/emails/senderId
+HTTP Method: POST <br>
+URL: http://localhost:9022/mofficer/api/emails/senderId <br>
 Payload: 
 
     {
@@ -99,7 +99,7 @@ Payload:
 
 **Response:**
 
-Status code: 202
+Status code: 202 <br>
 Entity: 
 
     {
