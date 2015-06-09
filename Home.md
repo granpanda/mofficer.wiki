@@ -60,21 +60,20 @@ URL: http://localhost:9022/mofficer/api/user-configs/senderId
 Status code: 200 <br>
 Entity: 
 
-     {
-            "emailHost": "smtp.gmail.com",
-            "emailPort": 587,
-            "senderUsername": "username",
-            "senderPassword": "password",
-            "senderEmail": "username@gmail.com",
-            "senderId": "senderId"
-        }
+    {
+        "emailHost": "smtp.gmail.com",
+        "emailPort": 587,
+        "senderUsername": "username",
+        "senderPassword": "password",
+        "senderEmail": "username@gmail.com",
+        "senderId": "senderId"
+    }
 
 ## EmailInfo
 
 The following is the EmailInfo resource represented as JSON:
 
     {
-        "senderEmail": "username@gmail.com",
         "recipients": ["qwe@gmail.com", "asd@hotmail.com", "zxc@fb.com"],
         "subject": "Welcome",
         "body": "Welcome to mofficer!"
@@ -91,7 +90,6 @@ URL: http://localhost:9022/mofficer/api/emails/senderId <br>
 Payload: 
 
     {
-        "senderEmail": "username@gmail.com",
         "recipients": ["qwe@gmail.com", "asd@hotmail.com", "zxc@fb.com"],
         "subject": "Welcome",
         "body": "Welcome to mofficer!"
